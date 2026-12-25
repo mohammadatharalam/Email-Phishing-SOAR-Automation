@@ -1,0 +1,8 @@
+# SOAR EDE - Python Integration Dependencies
+# Tested with Python 3.15.2 on Windows 11
+
+# Shuffle SOAR API integration
+requests==2.34.2
+
+# Secure Splunk HEC integration
+urllib3==2.8.1

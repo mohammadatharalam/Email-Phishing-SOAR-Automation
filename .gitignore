@@ -1,0 +1,72 @@
+# Private credentials and certificates
+Email-Phishing Important Files/
+credentials/
+certificates/
+
+# API keys and tokens
+*API Key*.txt
+*Token*.txt
+*.pem
+*.key
+*.pfx
+*.p12
+shuffle_api.xml
+splunk_hec.xml
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Live investigation data and ingestion state
+soar_investigations.json
+ingested_executions.json
+soar_investigations_backup.json
+ingested_executions_backup.json
+
+# Backup files
+*_backup*
+*_original.json
+*.bak
+*.tmp
+
+# Unreviewed evidence and dashboard exports
+evidence/
+08-Evidence-Screenshots/
+*.pdf
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.temp
+
+# Windows system files
+Thumbs.db
+desktop.ini
+# Superseded architecture diagram
+01-Architecture/SOAR EDE Phishing Response Architecture.png
+
+# Live laboratory scripts - pending sanitization
+06-Python-Integration/scripts/*.py
+
+# Unreviewed dashboard configuration
+07-SOC-Dashboard/dashboard_current_backup.json
+
+# Unreviewed dashboard exports
+07-SOC-Dashboard/exports/
+
+# Allow reviewed Python scripts
+!06-Python-Integration/scripts/hec_test.py
+!06-Python-Integration/scripts/shuffle_api_test.py
+!06-Python-Integration/scripts/shuffle_execution_fetch_updated.py
+!06-Python-Integration/scripts/splunk_investigation_ingestion.py
